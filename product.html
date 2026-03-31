@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RootRevive Hair Fall Control Kit — Complete hair fall solution with DHT blocker shampoo, scalp serum & biotin supplements. Doctor-prescribed & clinically proven." />
+  <title>Hair Fall Control Kit — RootRevive</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="product.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- ANNOUNCEMENT BAR                            -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="announcement-bar" id="announcement-bar">
+    <div class="container announcement-inner">
+      <p>🌿 Get <strong>20% off</strong> your personalized hair growth plan&nbsp;&nbsp;|&nbsp;&nbsp;Code: <strong>HAIR20</strong>&nbsp;&nbsp;|&nbsp;&nbsp;Free shipping on orders above ₹999</p>
+      <button class="announcement-close" id="announcement-close" aria-label="Close announcement">&times;</button>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- STICKY HEADER                               -->
+  <!-- ═══════════════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="RootRevive Home">
+        <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 2C16 2 6 10 6 18C6 23.5228 10.4772 28 16 28C21.5228 28 26 23.5228 26 18C26 10 16 2 16 2Z" fill="currentColor" opacity="0.15"/>
+          <path d="M16 2C16 2 6 10 6 18C6 23.5228 10.4772 28 16 28C21.5228 28 26 23.5228 26 18C26 10 16 2 16 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M16 28V12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M16 18C16 18 20 15 20 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M16 22C16 22 12 19 12 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Root<span class="logo-accent">Revive</span></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html#products" class="nav-link">Shop</a></li>
+          <li><a href="index.html#how-it-works" class="nav-link">The Science</a></li>
+          <li><a href="index.html#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="index.html#ingredients" class="nav-link">Ingredients</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" id="cart-toggle" aria-label="Open shopping cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <ul class="mobile-nav-links">
+        <li><a href="index.html#products" class="mobile-nav-link">Shop</a></li>
+        <li><a href="index.html#how-it-works" class="mobile-nav-link">The Science</a></li>
+        <li><a href="index.html#testimonials" class="mobile-nav-link">Reviews</a></li>
+        <li><a href="index.html#ingredients" class="mobile-nav-link">Ingredients</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- BREADCRUMB                                  -->
+  <!-- ═══════════════════════════════════════════ -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#products">Shop</a></li>
+        <li aria-current="page">Hair Fall Control Kit</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PRODUCT DETAIL SECTION                      -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="product-detail">
+    <div class="container product-detail-inner">
+
+      <!-- LEFT: Image Gallery -->
+      <div class="product-gallery">
+        <div class="gallery-main" id="gallery-main">
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&h=700&fit=crop" alt="Hair Fall Control Kit — full kit view" id="main-image" />
+          <span class="gallery-badge">Bestseller</span>
+        </div>
+        <div class="gallery-thumbs" id="gallery-thumbs">
+          <button class="thumb active" data-index="0" aria-label="View image 1">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=120&h=120&fit=crop" alt="Kit full view" />
+          </button>
+          <button class="thumb" data-index="1" aria-label="View image 2">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=120&h=120&fit=crop" alt="Serum bottle close-up" />
+          </button>
+          <button class="thumb" data-index="2" aria-label="View image 3">
+            <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?w=120&h=120&fit=crop" alt="Natural herb ingredients" />
+          </button>
+          <button class="thumb" data-index="3" aria-label="View image 4">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=120&h=120&fit=crop" alt="Healthy hair results" />
+          </button>
+        </div>
+      </div>
+
+      <!-- RIGHT: Product Info -->
+      <div class="product-info-detail">
+        <div class="product-tag-row">
+          <span class="product-tag">Doctor Prescribed</span>
+          <span class="product-tag tag-green">Clinically Proven</span>
+        </div>
+
+        <h1 class="product-title">Hair Fall Control Kit</h1>
+        <p class="product-short-desc">Complete hair fall solution with DHT blocker shampoo, scalp serum &amp; biotin supplements — prescribed by 300+ dermatologists across India.</p>
+
+        <!-- Rating Summary -->
+        <div class="product-rating-summary">
+          <div class="stars-lg">
+            <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star half">★</span>
+          </div>
+          <span class="rating-number">4.6</span>
+          <a href="#reviews" class="rating-link">2,847 reviews</a>
+        </div>
+
+        <!-- Pricing -->
+        <div class="product-price-block">
+          <span class="price-current">₹1,499</span>
+          <span class="price-mrp">₹1,999</span>
+          <span class="price-save">You save ₹500 (25%)</span>
+        </div>
+        <p class="price-tax-note">Inclusive of all taxes. Free shipping on orders above ₹999.</p>
+
+        <!-- Size / variant selector -->
+        <div class="variant-selector">
+          <h4 class="variant-label">Kit Duration</h4>
+          <div class="variant-options" id="variant-options">
+            <button class="variant-btn" data-variant="1month" data-price="1499">
+              <span class="variant-duration">1 Month</span>
+              <span class="variant-price">₹1,499</span>
+            </button>
+            <button class="variant-btn active" data-variant="3month" data-price="3999">
+              <span class="variant-duration">3 Months</span>
+              <span class="variant-price">₹3,999</span>
+              <span class="variant-save-tag">Save 11%</span>
+            </button>
+            <button class="variant-btn" data-variant="6month" data-price="6999">
+              <span class="variant-duration">6 Months</span>
+              <span class="variant-price">₹6,999</span>
+              <span class="variant-save-tag">Save 22%</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quantity + Add to Cart -->
+        <div class="product-actions">
+          <div class="qty-selector">
+            <button class="qty-btn-lg" id="qty-minus" aria-label="Decrease quantity">−</button>
+            <span class="qty-display" id="qty-display">1</span>
+            <button class="qty-btn-lg" id="qty-plus" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="btn btn-primary btn-lg btn-add-main" id="add-to-cart-main" data-product-id="1" data-product-name="Hair Fall Control Kit" data-product-price="3999">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            <span class="btn-text">Add to Cart — ₹3,999</span>
+            <span class="btn-success-text">✓ Added to Cart!</span>
+          </button>
+        </div>
+
+        <!-- Trust Signals -->
+        <div class="product-trust-signals">
+          <div class="trust-signal-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>100% Genuine</span>
+          </div>
+          <div class="trust-signal-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            <span>Free Delivery</span>
+          </div>
+          <div class="trust-signal-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg>
+            <span>Easy Returns</span>
+          </div>
+          <div class="trust-signal-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Doctor Approved</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PRODUCT TABS                                -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="product-tabs-section">
+    <div class="container">
+      <div class="tabs-nav" id="tabs-nav" role="tablist">
+        <button class="tab-btn active" data-tab="description" role="tab" aria-selected="true">Description</button>
+        <button class="tab-btn" data-tab="ingredients" role="tab" aria-selected="false">Ingredients</button>
+        <button class="tab-btn" data-tab="how-to-use" role="tab" aria-selected="false">How to Use</button>
+        <button class="tab-btn" data-tab="reviews" role="tab" aria-selected="false">Reviews (2,847)</button>
+      </div>
+
+      <!-- Tab: Description -->
+      <div class="tab-panel active" id="tab-description" role="tabpanel">
+        <div class="tab-content-grid">
+          <div class="tab-text">
+            <h3>What's Inside the Kit</h3>
+            <p>The Hair Fall Control Kit is a comprehensive, dermatologist-designed treatment plan that attacks hair loss from multiple angles — both internally and externally. Each product in the kit works synergistically to block DHT, nourish the scalp, and strengthen hair from root to tip.</p>
+            <div class="kit-items">
+              <div class="kit-item">
+                <div class="kit-item-icon">1</div>
+                <div>
+                  <strong>DHT Blocker Shampoo (200ml)</strong>
+                  <p>Gently cleanses while blocking DHT — the hormone responsible for 95% of hair loss. Infused with Saw Palmetto and Caffeine.</p>
+                </div>
+              </div>
+              <div class="kit-item">
+                <div class="kit-item-icon">2</div>
+                <div>
+                  <strong>Scalp Revitalization Serum (50ml)</strong>
+                  <p>A topical treatment with Redensyl® and Procapil® that stimulates dormant follicles and increases hair density by up to 17%.</p>
+                </div>
+              </div>
+              <div class="kit-item">
+                <div class="kit-item-icon">3</div>
+                <div>
+                  <strong>Biotin + Ayurvedic Supplements (60 capsules)</strong>
+                  <p>Daily capsules combining Biotin, Bhringraj, Ashwagandha, and Amla to nourish hair from within and reduce stress-related hair fall.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-highlight-card">
+            <h4>Clinical Results</h4>
+            <div class="result-stat">
+              <span class="result-number">93%</span>
+              <span class="result-text">reported reduced hair fall within 3 months</span>
+            </div>
+            <div class="result-stat">
+              <span class="result-number">78%</span>
+              <span class="result-text">saw visible regrowth at the 5-month mark</span>
+            </div>
+            <div class="result-stat">
+              <span class="result-number">4.6★</span>
+              <span class="result-text">average rating from 2,847 customers</span>
+            </div>
+            <p class="result-note">*Based on a clinical study of 1,200 participants over 6 months.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Ingredients -->
+      <div class="tab-panel" id="tab-ingredients" role="tabpanel">
+        <div class="ingredients-detail-grid">
+          <div class="ingredient-detail-card">
+            <div class="ingredient-detail-icon">🌿</div>
+            <h4>Saw Palmetto Extract</h4>
+            <p>A natural DHT blocker that inhibits 5-alpha reductase — the enzyme that converts testosterone to DHT, preventing follicle miniaturization.</p>
+            <span class="ingredient-source">Source: North American Serenoa Repens</span>
+          </div>
+          <div class="ingredient-detail-card">
+            <div class="ingredient-detail-icon">🧬</div>
+            <h4>Redensyl®</h4>
+            <p>A patented stem cell activator that targets hair follicle stem cells and outer root sheath cells to reactivate dormant follicles.</p>
+            <span class="ingredient-source">Clinically proven in 3 months</span>
+          </div>
+          <div class="ingredient-detail-card">
+            <div class="ingredient-detail-icon">☕</div>
+            <h4>Caffeine</h4>
+            <p>Stimulates scalp microcirculation, extends the anagen (growth) phase, and counteracts the suppressive effect of testosterone on hair follicles.</p>
+            <span class="ingredient-source">Topical scalp application</span>
+          </div>
+          <div class="ingredient-detail-card">
+            <div class="ingredient-detail-icon">🌱</div>
+            <h4>Bhringraj (Eclipta Alba)</h4>
+            <p>Known as the "King of Herbs" in Ayurveda. Promotes hair growth, prevents premature greying, and strengthens roots. Rich in Ecliptine.</p>
+            <span class="ingredient-source">100% organic, sustainably sourced</span>
+          </div>
+          <div class="ingredient-detail-card">
+            <div class="ingredient-detail-icon">💊</div>
+            <h4>Biotin (Vitamin B7)</h4>
+            <p>Essential vitamin for keratin production. Strengthens hair structure, reduces breakage, and promotes thicker, healthier strands from within.</p>
+            <span class="ingredient-source">10,000 mcg per daily serving</span>
+          </div>
+          <div class="ingredient-detail-card">
+            <div class="ingredient-detail-icon">🍃</div>
+            <h4>Ashwagandha</h4>
+            <p>An adaptogen that reduces cortisol and stress-induced hair fall. Boosts DHEA-S levels to support the anagen phase of hair growth.</p>
+            <span class="ingredient-source">KSM-66 Ashwagandha root extract</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: How to Use -->
+      <div class="tab-panel" id="tab-how-to-use" role="tabpanel">
+        <div class="how-to-use-steps">
+          <div class="use-step">
+            <div class="use-step-time">Morning</div>
+            <div class="use-step-content">
+              <h4>Step 1: Biotin Supplement</h4>
+              <p>Take 1 capsule of Biotin + Ayurvedic Supplement with breakfast. Consistency is key — don't skip days.</p>
+            </div>
+          </div>
+          <div class="use-step">
+            <div class="use-step-time">Evening</div>
+            <div class="use-step-content">
+              <h4>Step 2: DHT Blocker Shampoo</h4>
+              <p>Wet hair, apply a coin-sized amount, and massage into scalp for 2–3 minutes. Let it sit for 1 minute, then rinse. Use 3–4 times per week.</p>
+            </div>
+          </div>
+          <div class="use-step">
+            <div class="use-step-time">Night</div>
+            <div class="use-step-content">
+              <h4>Step 3: Scalp Serum</h4>
+              <p>Apply 5–6 drops of the scalp serum directly to the affected areas on a clean, dry scalp. Massage gently. Do not wash for 8 hours.</p>
+            </div>
+          </div>
+        </div>
+        <div class="use-tip-card">
+          <strong>💡 Pro Tip</strong>
+          <p>For best results, follow this routine consistently for at least 5 months. Take monthly progress photos to track visible changes. 93% of users who followed the plan for 5+ months reported significant improvement.</p>
+        </div>
+      </div>
+
+      <!-- Tab: Reviews -->
+      <div class="tab-panel" id="tab-reviews" role="tabpanel">
+        <!-- Review Summary -->
+        <div class="reviews-header" id="reviews">
+          <div class="review-summary-card">
+            <div class="review-big-rating">
+              <span class="big-number">4.6</span>
+              <div>
+                <div class="stars-lg">
+                  <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star half">★</span>
+                </div>
+                <span class="review-total">Based on 2,847 reviews</span>
+              </div>
+            </div>
+            <div class="rating-bars">
+              <div class="rating-bar-row">
+                <span class="bar-label">5★</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 62%;"></div></div>
+                <span class="bar-count">1,765</span>
+              </div>
+              <div class="rating-bar-row">
+                <span class="bar-label">4★</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 22%;"></div></div>
+                <span class="bar-count">626</span>
+              </div>
+              <div class="rating-bar-row">
+                <span class="bar-label">3★</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 10%;"></div></div>
+                <span class="bar-count">285</span>
+              </div>
+              <div class="rating-bar-row">
+                <span class="bar-label">2★</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 4%;"></div></div>
+                <span class="bar-count">114</span>
+              </div>
+              <div class="rating-bar-row">
+                <span class="bar-label">1★</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 2%;"></div></div>
+                <span class="bar-count">57</span>
+              </div>
+            </div>
+          </div>
+          <div class="review-write-cta">
+            <h4>Share Your Experience</h4>
+            <p>Bought this product? Let others know how it worked for you.</p>
+            <button class="btn btn-outline" id="write-review-btn">Write a Review</button>
+          </div>
+        </div>
+
+        <!-- Review Filters -->
+        <div class="review-filters">
+          <button class="filter-chip active" data-filter="all">All Reviews</button>
+          <button class="filter-chip" data-filter="5">5 Star</button>
+          <button class="filter-chip" data-filter="4">4 Star</button>
+          <button class="filter-chip" data-filter="3">3 Star</button>
+          <button class="filter-chip" data-filter="verified">Verified Only</button>
+        </div>
+
+        <!-- Review Cards -->
+        <div class="reviews-list" id="reviews-list">
+          <div class="review-card" data-stars="5">
+            <div class="review-card-header">
+              <div class="reviewer-avatar">RM</div>
+              <div class="reviewer-info">
+                <strong>Rahul Mehta</strong>
+                <span class="reviewer-meta">Mumbai · 6 months ago · <span class="verified-badge">✓ Verified Purchase</span></span>
+              </div>
+            </div>
+            <div class="review-stars">
+              <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span>
+              <strong class="review-title">Incredible results — wish I started sooner!</strong>
+            </div>
+            <p class="review-text">I was extremely skeptical about any hair growth product after trying several that did nothing. But after 5 months of following my personalized plan from RootRevive, the results are genuinely incredible. My hairline has visibly improved — especially the temple area — and I'm seeing baby hairs growing in. The DHT shampoo doesn't dry out my hair like others I've tried, and the supplements are easy to take daily.</p>
+            <div class="review-images">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Before treatment" />
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="After treatment" />
+            </div>
+            <div class="review-footer">
+              <button class="review-helpful-btn" aria-label="Mark as helpful">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/></svg>
+                Helpful (42)
+              </button>
+              <span class="review-date">Oct 15, 2025</span>
+            </div>
+          </div>
+
+          <div class="review-card" data-stars="5">
+            <div class="review-card-header">
+              <div class="reviewer-avatar" style="background: #e0f2fe; color: #0284c7;">PS</div>
+              <div class="reviewer-info">
+                <strong>Priya Sharma</strong>
+                <span class="reviewer-meta">Delhi · 4 months ago · <span class="verified-badge">✓ Verified Purchase</span></span>
+              </div>
+            </div>
+            <div class="review-stars">
+              <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span>
+              <strong class="review-title">The doctor consultation made all the difference</strong>
+            </div>
+            <p class="review-text">What sets RootRevive apart is the proper diagnosis. They identified that my hair fall was stress-related (which no other brand even asked about) and gave me a holistic plan. Hair fall reduced by about 70% in 3 months. The Ayurvedic supplements are gentle on the stomach too. Highly recommend!</p>
+            <div class="review-footer">
+              <button class="review-helpful-btn" aria-label="Mark as helpful">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/></svg>
+                Helpful (31)
+              </button>
+              <span class="review-date">Dec 02, 2025</span>
+            </div>
+          </div>
+
+          <div class="review-card" data-stars="4">
+            <div class="review-card-header">
+              <div class="reviewer-avatar" style="background: #fef3c7; color: #d97706;">AV</div>
+              <div class="reviewer-info">
+                <strong>Ankit Verma</strong>
+                <span class="reviewer-meta">Bangalore · 8 months ago · <span class="verified-badge">✓ Verified Purchase</span></span>
+              </div>
+            </div>
+            <div class="review-stars">
+              <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star">★</span>
+              <strong class="review-title">Solid product — results take patience</strong>
+            </div>
+            <p class="review-text">The combo of Ayurvedic herbs + Minoxidil has been a game-changer for my thinning crown area. Didn't see much in the first 2 months (which they warned me about), but month 3 onward the density started improving noticeably. Taking off one star because the shampoo runs out faster than the other products.</p>
+            <div class="review-footer">
+              <button class="review-helpful-btn" aria-label="Mark as helpful">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/></svg>
+                Helpful (18)
+              </button>
+              <span class="review-date">Jul 22, 2025</span>
+            </div>
+          </div>
+
+          <div class="review-card" data-stars="5">
+            <div class="review-card-header">
+              <div class="reviewer-avatar" style="background: #fce7f3; color: #db2777;">NK</div>
+              <div class="reviewer-info">
+                <strong>Neha Kulkarni</strong>
+                <span class="reviewer-meta">Pune · 3 months ago · <span class="verified-badge">✓ Verified Purchase</span></span>
+              </div>
+            </div>
+            <div class="review-stars">
+              <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span>
+              <strong class="review-title">Finally something that actually works for women!</strong>
+            </div>
+            <p class="review-text">As a woman dealing with postpartum hair loss, I tried everything. The personalized plan from RootRevive was the first thing that genuinely addressed MY specific issue. The supplements are plant-based and safe for breastfeeding (verified with their doctor). My parting looks so much less wide now after just 4 months.</p>
+            <div class="review-footer">
+              <button class="review-helpful-btn" aria-label="Mark as helpful">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/></svg>
+                Helpful (56)
+              </button>
+              <span class="review-date">Jan 10, 2026</span>
+            </div>
+          </div>
+
+          <div class="review-card" data-stars="3">
+            <div class="review-card-header">
+              <div class="reviewer-avatar" style="background: #f3e8ff; color: #7c3aed;">SK</div>
+              <div class="reviewer-info">
+                <strong>Suresh Kumar</strong>
+                <span class="reviewer-meta">Hyderabad · 2 months ago · <span class="verified-badge">✓ Verified Purchase</span></span>
+              </div>
+            </div>
+            <div class="review-stars">
+              <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star">★</span><span class="star">★</span>
+              <strong class="review-title">Too early to tell, but promising</strong>
+            </div>
+            <p class="review-text">I'm only 2 months in, so I can't comment on regrowth yet. What I can say is that my hair fall has noticeably reduced — I see fewer strands on my pillow. The products smell good and feel premium. Will update my review after the 5-month mark.</p>
+            <div class="review-footer">
+              <button class="review-helpful-btn" aria-label="Mark as helpful">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/></svg>
+                Helpful (7)
+              </button>
+              <span class="review-date">Feb 05, 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-pagination">
+          <button class="btn btn-outline" id="load-more-reviews">Load More Reviews</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- RELATED PRODUCTS                            -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="related-products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">You May Also Like</span>
+        <h2 class="section-title">Complete Your Routine</h2>
+      </div>
+      <div class="related-grid">
+        <div class="product-card" data-product-id="2" data-product-name="Minoxidil 5% Solution" data-product-price="799">
+          <div class="product-badge badge-new">Doctor's Pick</div>
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=400&fit=crop" alt="Minoxidil 5% topical solution" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Minoxidil 5% Solution</h3>
+            <div class="product-rating">
+              <div class="stars"><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span></div>
+              <span class="rating-count">(4,212)</span>
+            </div>
+            <div class="product-pricing">
+              <span class="product-price">₹799</span>
+              <span class="product-mrp">₹999</span>
+            </div>
+            <button class="btn btn-add-cart" data-product-id="2" aria-label="Add to cart">
+              <span class="btn-text">Add to Cart</span>
+              <span class="btn-success-text">✓ Added!</span>
+            </button>
+          </div>
+        </div>
+        <div class="product-card" data-product-id="3" data-product-name="Ayurvedic Hair Herbs" data-product-price="649">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?w=400&h=400&fit=crop" alt="Ayurvedic herbal supplements" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Ayurvedic Hair Herbs</h3>
+            <div class="product-rating">
+              <div class="stars"><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star">★</span></div>
+              <span class="rating-count">(1,589)</span>
+            </div>
+            <div class="product-pricing">
+              <span class="product-price">₹649</span>
+              <span class="product-mrp">₹849</span>
+            </div>
+            <button class="btn btn-add-cart" data-product-id="3" aria-label="Add to cart">
+              <span class="btn-text">Add to Cart</span>
+              <span class="btn-success-text">✓ Added!</span>
+            </button>
+          </div>
+        </div>
+        <div class="product-card" data-product-id="4" data-product-name="Scalp Nourishing Oil" data-product-price="549">
+          <div class="product-badge badge-new">New Launch</div>
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?w=400&h=400&fit=crop" alt="Scalp nourishing oil" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Scalp Nourishing Oil</h3>
+            <div class="product-rating">
+              <div class="stars"><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star half">★</span></div>
+              <span class="rating-count">(927)</span>
+            </div>
+            <div class="product-pricing">
+              <span class="product-price">₹549</span>
+              <span class="product-mrp">₹749</span>
+            </div>
+            <button class="btn btn-add-cart" data-product-id="4" aria-label="Add to cart">
+              <span class="btn-text">Add to Cart</span>
+              <span class="btn-success-text">✓ Added!</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- FOOTER                                      -->
+  <!-- ═══════════════════════════════════════════ -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo" aria-label="RootRevive Home">
+            <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2C16 2 6 10 6 18C6 23.5228 10.4772 28 16 28C21.5228 28 26 23.5228 26 18C26 10 16 2 16 2Z" fill="currentColor" opacity="0.15"/>
+              <path d="M16 2C16 2 6 10 6 18C6 23.5228 10.4772 28 16 28C21.5228 28 26 23.5228 26 18C26 10 16 2 16 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M16 28V12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M16 18C16 18 20 15 20 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M16 22C16 22 12 19 12 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-text">Root<span class="logo-accent">Revive</span></span>
+          </a>
+          <p class="footer-tagline">Science-backed hair growth solutions combining the best of Ayurveda and modern dermatology.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram" class="social-link"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" aria-label="Twitter" class="social-link"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+            <a href="#" aria-label="YouTube" class="social-link"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Company</h4>
+          <ul><li><a href="#">About Us</a></li><li><a href="#">Our Doctors</a></li><li><a href="#">Careers</a></li><li><a href="#">Blog</a></li></ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Support</h4>
+          <ul><li><a href="#">Help Center</a></li><li><a href="#">Track Order</a></li><li><a href="#">Shipping Info</a></li><li><a href="#">Returns</a></li></ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Legal</h4>
+          <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Refund Policy</a></li></ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay in the loop</h4>
+          <p>Get exclusive hair care tips, offers, and early access.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Enter your email" aria-label="Email for newsletter" required />
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 RootRevive. All rights reserved. Made with 🌿 in India.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- CART DRAWER                                 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+    <div class="cart-drawer-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close-btn" id="cart-close" aria-label="Close cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="cart-drawer-body" id="cart-drawer-body">
+      <div class="cart-empty" id="cart-empty">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <p>Your cart is empty</p>
+        <span>Browse our products and add items to get started.</span>
+      </div>
+    </div>
+    <div class="cart-drawer-footer" id="cart-drawer-footer" style="display:none;">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cart-total-price">₹0</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</button>
+      <p class="cart-footer-note">Shipping & taxes calculated at checkout</p>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+  <script src="product.js"></script>
+</body>
+</html>
